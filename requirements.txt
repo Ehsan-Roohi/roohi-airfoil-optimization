@@ -1,0 +1,10 @@
+aerosandbox
+cma
+cupy
+matplotlib
+neuralfoil
+nevergrad
+numba
+numpy
+opencv-python
+scipy
